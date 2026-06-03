@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="retro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="小名咖啡專注於提供最純粹的咖啡體驗，使用在地小農的優質咖啡豆，每一口都是懷舊的滋味。來體驗我們的獨特魅力吧！">
+  <title>小名咖啡 | 復古咖啡的味道</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="小名咖啡 | 復古咖啡的味道">
+  <meta property="og:description" content="小名咖啡專注於提供最純粹的咖啡體驗，使用在地小農的優質咖啡豆，每一口都是懷舊的滋味。來體驗我們的獨特魅力吧！">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1447933601403-0c6688de566e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4Njg2NzV8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBjYWZlJTIwYmVhbnN8ZW58MHwwfHx8MTc4MDQ3NzU2NHww&ixlib=rb-4.1.0&q=85">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="小名咖啡 | 復古咖啡的味道">
+  <meta name="twitter:description" content="小名咖啡專注於提供最純粹的咖啡體驗，使用在地小農的優質咖啡豆，每一口都是懷舊的滋味。來體驗我們的獨特魅力吧！">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1447933601403-0c6688de566e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4Njg2NzV8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBjYWZlJTIwYmVhbnN8ZW58MHwwfHx8MTc4MDQ3NzU2NHww&ixlib=rb-4.1.0&q=85">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+  Section     : Header
+  Variant     : 1
+  Layout      : Logo left + nav center + CTA right
+  Placeholders: 小名咖啡, 首頁~顧客評價, 立即預約
+============================================================ -->
+<header class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="navbar container mx-auto max-w-6xl px-4">
+    <div class="navbar-start">
+      <a href="#" class="text-xl font-bold text-primary">小名咖啡</a>
+    </div>
+    <nav class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal gap-1 text-sm font-medium">
+        <li><a href="#hero">首頁</a></li>
+        <li><a href="#features">服務項目</a></li>
+        <li><a href="#about">關於我們</a></li>
+        <li><a href="#contact">聯絡我們</a></li>
+        <li><a href="#testimonials">顧客評價</a></li>
+      </ul>
+    </nav>
+    <div class="navbar-end gap-2">
+      <a href="#contact" class="btn btn-primary btn-sm hidden lg:flex">立即預約</a>
+      <button class="btn btn-ghost btn-square lg:hidden" onclick="toggleMobileMenu()">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile dropdown -->
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-base-200 bg-base-100">
+    <ul class="menu p-4 gap-1">
+      <li><a href="#hero">首頁</a></li>
+      <li><a href="#features">服務項目</a></li>
+      <li><a href="#about">關於我們</a></li>
+      <li><a href="#contact">聯絡我們</a></li>
+      <li><a href="#testimonials">顧客評價</a></li>
+    </ul>
+    <div class="px-4 pb-4">
+      <a href="#contact" class="btn btn-primary btn-sm w-full">立即預約</a>
+    </div>
+  </div>
+</header>
+
+
+  <!-- ============================================================
+  Section     : Hero
+  Variant     : 6
+  Layout      : Gradient orb background + split (text left, image right)
+  Placeholders: 在地的咖啡情懷, 每一杯都是用心製作, 小名咖啡專注於提供最純粹的咖啡體驗，使用在地小農的優質咖啡豆，每一口都是懷舊的滋味。來體驗我們的獨特魅力吧！,
+                探索菜單, 立即品嚐, https://images.unsplash.com/photo-1447933601403-0c6688de566e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4Njg2NzV8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBjYWZlJTIwYmVhbnN8ZW58MHwwfHx8MTc4MDQ3NzU2NHww&ixlib=rb-4.1.0&q=85
+============================================================ -->
+<section id="hero" class="bg-base-200 relative overflow-hidden min-h-[80vh] flex items-center">
+  <!-- Decorative gradient orbs -->
+  <div class="absolute top-0 left-0 w-[32rem] h-[32rem] bg-primary/15 rounded-full blur-3xl -translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+  <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-secondary/12 rounded-full blur-3xl translate-y-1/3 pointer-events-none"></div>
+  <div class="absolute top-1/3 right-0 w-64 h-64 bg-accent/8 rounded-full blur-2xl translate-x-1/3 pointer-events-none"></div>
+  <!-- Industry decoration -->
+  <i class="fa-solid fa-mug-hot absolute top-4 right-4 pointer-events-none select-none" style="font-size:160px;opacity:0.05;transform:rotate(10deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-mug-saucer absolute bottom-4 left-4 pointer-events-none select-none" style="font-size:120px;opacity:0.04;transform:rotate(-25deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-droplet absolute top-1/3 right-4 pointer-events-none select-none" style="font-size:80px;opacity:0.03;transform:rotate(15deg)" aria-hidden="true"></i>
+  <!-- Content -->
+  <div class="container mx-auto max-w-6xl px-4 py-16 relative z-10">
+    <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+      <!-- Left: Text -->
+      <div class="flex-1 text-center lg:text-left">
+        <div class="badge badge-primary badge-lg mb-6 px-5 py-3 tracking-widest text-xs uppercase font-semibold">每一杯都是用心製作</div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight mb-6">在地的咖啡情懷</h1>
+        <p class="text-base-content/60 text-lg md:text-xl mb-10 max-w-xl font-light leading-relaxed">小名咖啡專注於提供最純粹的咖啡體驗，使用在地小農的優質咖啡豆，每一口都是懷舊的滋味。來體驗我們的獨特魅力吧！</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <a href="#contact" class="btn btn-primary btn-lg px-10">探索菜單</a>
+          <a href="#about" class="btn btn-outline btn-lg px-10">立即品嚐</a>
+        </div>
+      </div>
+      <!-- Right: Image -->
+      <div class="flex-1 w-full lg:max-w-lg">
+        <div class="rounded-2xl overflow-hidden shadow-2xl ring-1 ring-base-content/10">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4Njg2NzV8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBjYWZlJTIwYmVhbnN8ZW58MHwwfHx8MTc4MDQ3NzU2NHww&ixlib=rb-4.1.0&q=85" alt="在地的咖啡情懷" class="w-full h-[45vh] object-cover">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ============================================================
+  Section     : Features
+  Variant     : 4
+  Layout      : Compact 2-row x 3-col numbered card grid (up to 6 items)
+  Placeholders: 我們的特色, 細膩的咖啡藝術，觸動味蕾的享受,
+                在地咖啡豆 ~ ,
+                我們的咖啡豆來自於中壢在地的小農，保持了最自然的風味。 ~ ,
+                <i class="fa-solid fa-mug-hot absolute top-4 left-4 pointer-events-none select-none" style="font-size:180px;opacity:0.04;transform:rotate(-15deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-mug-saucer absolute bottom-4 right-4 pointer-events-none select-none" style="font-size:140px;opacity:0.03;transform:rotate(20deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-droplet absolute top-1/2 left-4 pointer-events-none select-none" style="font-size:90px;opacity:0.025;transform:rotate(-10deg)" aria-hidden="true"></i>
+                (items 4~6 wrapped in ... block markers)
+============================================================ -->
+<section id="features" class="bg-primary py-16 md:py-24 relative overflow-hidden">
+  <i class="fa-solid fa-mug-hot absolute top-4 left-4 pointer-events-none select-none" style="font-size:180px;opacity:0.04;transform:rotate(-15deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-mug-saucer absolute bottom-4 right-4 pointer-events-none select-none" style="font-size:140px;opacity:0.03;transform:rotate(20deg)" aria-hidden="true"></i>
+  <i class="fa-solid fa-droplet absolute top-1/2 left-4 pointer-events-none select-none" style="font-size:90px;opacity:0.025;transform:rotate(-10deg)" aria-hidden="true"></i>
+  <div class="container mx-auto max-w-6xl px-4 relative z-10">
+    <!-- Header -->
+    <div class="text-center mb-12">
+      <p class="text-primary-content/70 font-semibold text-sm uppercase tracking-widest mb-2">細膩的咖啡藝術，觸動味蕾的享受</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-primary-content">我們的特色</h2>
+    </div>
+    <!-- Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Items 1~3 always shown -->
+      <div class="bg-primary-content/10 rounded-2xl p-6 border border-primary-content/20 hover:bg-primary-content/20 transition-colors">
+        <span class="text-5xl font-black text-primary-content/20 leading-none block mb-3">01</span>
+        <h3 class="font-bold text-lg text-primary-content mb-2">在地咖啡豆</h3>
+        <p class="text-primary-content/70 text-sm leading-relaxed">我們的咖啡豆來自於中壢在地的小農，保持了最自然的風味。</p>
+      </div>
+      <div class="bg-primary-content/10 rounded-2xl p-6 border border-primary-content/20 hover:bg-primary-content/20 transition-colors">
+        <span class="text-5xl font-black text-primary-content/20 leading-none block mb-3">02</span>
+        <h3 class="font-bold text-lg text-primary-content mb-2">舒適的環境</h3>
+        <p class="text-primary-content/70 text-sm leading-relaxed">復古懷舊的設計，讓您沉浸在悠閒的時光裡。</p>
+      </div>
+      <div class="bg-primary-content/10 rounded-2xl p-6 border border-primary-content/20 hover:bg-primary-content/20 transition-colors">
+        <span class="text-5xl font-black text-primary-content/20 leading-none block mb-3">03</span>
+        <h3 class="font-bold text-lg text-primary-content mb-2">多樣化的選擇</h3>
+        <p class="text-primary-content/70 text-sm leading-relaxed">提供多種咖啡、下午茶和簡餐，是您放鬆的最佳之地。</p>
+      </div>
+      <!-- Items 4~6 optional -->
+      
+      <div class="bg-primary-content/10 rounded-2xl p-6 border border-primary-content/20 hover:bg-primary-content/20 transition-colors">
+        <span class="text-5xl font-black text-primary-content/20 leading-none block mb-3">04</span>
+        <h3 class="font-bold text-lg text-primary-content mb-2">專業的服務</h3>
+        <p class="text-primary-content/70 text-sm leading-relaxed">我們的咖啡師經驗豐富，隨時為您提供最優質的服務。</p>
+      </div>
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+
+  <!-- ============================================================
+  Section     : Testimonials
+  Variant     : 1
+  Layout      : 3-column review cards with star rating
+  Placeholders: 顧客評價, 我們的顧客怎麼說,
+                小名咖啡的咖啡是我喝過最好喝的，濃郁且不苦！, 小美, 咖啡愛好者,
+                在這裡度過的每個午後都特別愉快，環境非常舒適！, 阿強, 常客,
+                簡餐也非常美味，去過幾次都滿意！, 小華, 美食評論家
+============================================================ -->
+<section id="testimonials" class="bg-base-200 py-16 md:py-24">
+  <div class="container mx-auto max-w-6xl px-4">
+    <div class="text-center mb-12">
+      <p class="text-primary font-semibold text-sm uppercase tracking-widest mb-2">我們的顧客怎麼說</p>
+      <h2 class="text-3xl md:text-4xl font-bold">顧客評價</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body gap-4">
+          <div class="flex gap-0.5 text-warning text-lg">★★★★★</div>
+          <p class="text-base-content/70 leading-relaxed italic">"小名咖啡的咖啡是我喝過最好喝的，濃郁且不苦！"</p>
+          <div class="flex items-center gap-3 mt-auto pt-4 border-t border-base-200">
+            <div class="avatar placeholder">
+              <div class="bg-primary text-primary-content rounded-full w-10 h-10 flex items-center justify-center font-bold">
+                小美
+              </div>
+            </div>
+            <div>
+              <p class="font-bold text-sm">小美</p>
+              <p class="text-xs text-base-content/50">咖啡愛好者</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body gap-4">
+          <div class="flex gap-0.5 text-warning text-lg">★★★★★</div>
+          <p class="text-base-content/70 leading-relaxed italic">"在這裡度過的每個午後都特別愉快，環境非常舒適！"</p>
+          <div class="flex items-center gap-3 mt-auto pt-4 border-t border-base-200">
+            <div class="avatar placeholder">
+              <div class="bg-secondary text-secondary-content rounded-full w-10 h-10 flex items-center justify-center font-bold">
+                阿強
+              </div>
+            </div>
+            <div>
+              <p class="font-bold text-sm">阿強</p>
+              <p class="text-xs text-base-content/50">常客</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body gap-4">
+          <div class="flex gap-0.5 text-warning text-lg">★★★★★</div>
+          <p class="text-base-content/70 leading-relaxed italic">"簡餐也非常美味，去過幾次都滿意！"</p>
+          <div class="flex items-center gap-3 mt-auto pt-4 border-t border-base-200">
+            <div class="avatar placeholder">
+              <div class="bg-accent text-accent-content rounded-full w-10 h-10 flex items-center justify-center font-bold">
+                小華
+              </div>
+            </div>
+            <div>
+              <p class="font-bold text-sm">小華</p>
+              <p class="text-xs text-base-content/50">美食評論家</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <!-- ============================================================
+  Section     : About
+  Variant     : 6
+  Layout      : Split columns — primary-color left panel + text right, no image
+  Placeholders: 關於小名咖啡, 我們的故事, 小名咖啡成立於地道的中壢巷弄，專注於提供真正的在地咖啡體驗。我們相信，用心與台灣小農的合作能產出最美味的咖啡，讓每一位顧客感受家的味道。, 了解更多
+============================================================ -->
+<section id="about" class="bg-base-100">
+  <div class="flex flex-col lg:flex-row min-h-[480px]">
+    <!-- Left: primary color panel -->
+    <div class="lg:w-5/12 bg-primary text-primary-content flex items-center justify-center py-16 md:py-24 px-8 md:px-14 relative overflow-hidden">
+      <!-- Decorative rings -->
+      <div class="absolute -top-20 -right-20 w-64 h-64 rounded-full border-2 border-primary-content/10 pointer-events-none"></div>
+      <div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full border border-primary-content/8 pointer-events-none"></div>
+      <!-- Small dot accent -->
+      <div class="absolute bottom-16 right-12 w-3 h-3 rounded-full bg-primary-content/15 pointer-events-none"></div>
+      <div class="absolute top-16 left-10 w-2 h-2 rounded-full bg-primary-content/20 pointer-events-none"></div>
+      <div class="max-w-xs text-center lg:text-left relative z-10">
+        <p class="text-primary-content/60 font-semibold text-sm uppercase tracking-widest mb-4">我們的故事</p>
+        <h2 class="text-3xl md:text-4xl font-black leading-tight mb-8">關於小名咖啡</h2>
+        <a href="#contact" class="btn btn-neutral btn-lg">了解更多</a>
+      </div>
+    </div>
+    <!-- Right: text content -->
+    <div class="lg:w-7/12 bg-base-100 flex items-center py-16 md:py-24 px-8 md:px-14 lg:px-20">
+      <div class="max-w-lg">
+        <div class="w-10 h-1 bg-primary rounded mb-6"></div>
+        <p class="text-base-content/70 text-lg leading-relaxed">小名咖啡成立於地道的中壢巷弄，專注於提供真正的在地咖啡體驗。我們相信，用心與台灣小農的合作能產出最美味的咖啡，讓每一位顧客感受家的味道。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+
+  <!-- ============================================================
+  Section     : Contact
+  Variant     : 7
+  Layout      : Large centered CTA + two action buttons (email + phone) — no form
+  Placeholders: 聯絡我們, 我們期待您的聯繫,
+                coffee@gmail.com, 0912345467
+  Note        : No form, no address — conversion-focused button CTA
+============================================================ -->
+<section id="contact" class="bg-base-100 py-20 md:py-32">
+  <div class="container mx-auto max-w-3xl px-4 text-center">
+    <p class="text-primary font-semibold text-sm uppercase tracking-widest mb-4">我們期待您的聯繫</p>
+    <h2 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight mb-6">聯絡我們</h2>
+    <div class="w-16 h-1 bg-primary rounded mx-auto mb-10"></div>
+    <!-- Action buttons -->
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="mailto:coffee@gmail.com"
+         class="btn btn-primary btn-lg gap-3 px-8">
+        <i class="fa-solid fa-envelope"></i>
+        coffee@gmail.com
+      </a>
+      <a href="tel:0912345467"
+         class="btn btn-outline btn-lg gap-3 px-8">
+        <i class="fa-solid fa-phone"></i>
+        0912345467
+      </a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ============================================================
+  Section     : Footer
+  Variant     : 3
+  Layout      : Center-aligned — logo center + link row + copyright
+  Placeholders: 小名咖啡, ,
+                服務項目 ~ 顧客評價, © 2025 小名咖啡. All rights reserved.
+============================================================ -->
+<footer class="bg-base-200 py-12">
+  <div class="container mx-auto max-w-4xl px-4 text-center">
+    <a href="#" class="text-2xl font-bold text-primary block mb-2">小名咖啡</a>
+    <p class="text-base-content/50 text-sm mb-6"></p>
+    <nav class="mb-8">
+      <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-base-content/70">
+        <li><a href="#" class="hover:text-primary transition-colors">服務項目</a></li>
+        <li><a href="#" class="hover:text-primary transition-colors">關於我們</a></li>
+        <li><a href="#" class="hover:text-primary transition-colors">聯絡我們</a></li>
+        <li><a href="#" class="hover:text-primary transition-colors">顧客評價</a></li>
+      </ul>
+    </nav>
+    <div class="border-t border-base-300 pt-6 text-xs text-base-content/40">
+      © 2025 小名咖啡. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
